@@ -8,8 +8,6 @@ on:
     paths:
       - ".github/workflows/notam-refresh.yml"
       - "Server/notam/**"
-  schedule:
-    - cron: "17 */3 * * *"
 
 concurrency:
   group: notam-refresh
